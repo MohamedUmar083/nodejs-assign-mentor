@@ -1,11 +1,12 @@
 import swaggerAutogen from "swagger-autogen";
-
+import dotenv from "dotenv";
+dotenv.config();
 const doc = {
   info: {
     title: "My API",
     description: "Description",
   },
-  host: "localhost:3000",
+  host: `localhost:${process.env.PORT}`,
 };
 
 const outputFile = "./swagger-output.json";
